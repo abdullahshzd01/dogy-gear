@@ -1,3 +1,5 @@
 .gitignore
 /temp
 *.docx
+config.bat
+node_modules
